@@ -1,0 +1,38 @@
+
+.main{
+
+    width: 100%;
+    height:auto;
+    background-color: aqua;
+}
+
+.head1{
+    
+    border-style: dashed;
+    border: 2px solid blue;
+    width: 60px;
+    height: auto;
+    text-align: center;
+
+    
+}
+.head2{
+    
+background-color: beige;
+    width: 100%;
+}
+#part1{
+    border: 2px solid blue;
+    height: auto;
+    text-align: center;
+    
+
+}
+#part2{
+    background-color: brown;
+    width: auto;
+    height: 40%;
+    text-align: center;
+    border: 2px solid blue;
+    
+}

@@ -1,0 +1,78 @@
+/* Make header and navbar stick to the top, and push page content down */
+body {
+    margin: 0;
+    padding-top: 132px; /* header (60px) + party details (32px) + navbar (40px) */
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: blue;
+    color: white;
+    height: 30px;
+    padding: 0 16px;
+    gap: 16px;
+    z-index: 1000;
+}
+
+#name {
+    font-size: 13px;
+    font-weight: 700;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+    margin: 0;
+}
+
+#logo {
+    display: flex;
+    gap: 8px;
+    height: 40px;
+    width: auto;
+    align-items: center;
+}
+
+.party-details {
+    position: fixed;
+    top: 30px;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: blue;
+    color: white;
+    font-size: 0.9rem;
+    padding: 6px 16px;
+    z-index: 999;
+}
+
+.navbar {
+    position: fixed;
+    top: 60px; /* header (60) + party details (32) */
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    color: white;
+    font-size: 13px;
+    background-color: black;
+    padding: 0px;
+    z-index: 998;
+}
+
+.navbar a {
+    color: white;
+    font-size: 0.95rem;
+    text-decoration: none;
+    padding: 4px 8px;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+    
+<p id="current-time">
+</p>
+
+<script>
+  function updateTime() {
+    const timeElement = document.getElementById("current-time");
+    const now = new Date();
+    timeElement.textContent = now.toLocaleTimeString();
+  }
+
+  // Update time initially
+  updateTime();
+  
+  // Update time every second
+  setInterval(updateTime, 1000); //
+</script>
+
+</body>
+</html>
